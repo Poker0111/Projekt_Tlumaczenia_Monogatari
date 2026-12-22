@@ -18,9 +18,9 @@ Video File: ../../../filmy_seriale/Seriale dla dekeneratów/化物語(2009)/物�
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.500000
-Scroll Position: 1032
-Active Line: 1057
-Video Position: 35302
+Scroll Position: 62
+Active Line: 95
+Video Position: 3132
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -149,6 +149,7 @@ Dialogue: 0,0:02:09.53,0:02:09.73,Plansza Yellow,,0,0,0,,{\fs110\pos(966,254)}Ye
 Dialogue: 0,0:02:09.73,0:02:10.53,Plansza,,0,0,0,,{\fs40\pos(1198,474)}Dlatego to, że Senjougahara, wbrew swojej naturze\Nczuje do mnie aż tak wielką i zbędną wdzięczność,\Nmoże po prostu nie dało się tego uniknąć...
 Dialogue: 0,0:02:09.73,0:02:10.53,Plansza,,0,0,0,,{\fs40\pos(920,950)}Zostawiając na boku fizyczne niedogodności,\Nrozwiązanie problemów, które gnębiły ją psychicznie...\NDla niej samej musiało być to bezcenne, nie do przecenienia osiągnięcie.
 Dialogue: 0,0:02:10.61,0:02:15.03,Plansza - orange,,0,0,0,,{\pos(972,678)}Ślimak Mayoi Część Druga
+Dialogue: 0,0:02:10.61,0:02:15.03,Plansza - orange,,0,0,0,,{\fs40\pos(964,212)}Odcinek czwarty
 Comment: 0,0:02:40.79,0:02:41.62,Default,Japoński,0,0,0,,（戦場ヶ原(せんじょうがはら)）この辺り
 Dialogue: 0,0:02:40.79,0:02:41.62,Dialog,Dialog,0,0,0,,Ta okolica...
 Comment: 0,0:02:41.74,0:02:42.75,Default,Japoński,0,0,0,,（阿良々木(あららぎ)）は？

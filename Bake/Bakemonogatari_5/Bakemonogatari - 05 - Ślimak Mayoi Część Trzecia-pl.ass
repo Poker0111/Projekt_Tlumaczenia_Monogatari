@@ -18,45 +18,45 @@ Video File: ../../../filmy_seriale/Seriale dla dekeneratów/化物語(2009)/物�
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.250000
-Scroll Position: 895
-Active Line: 904
-Video Position: 34796
+Scroll Position: 99
+Active Line: 144
+Video Position: 4790
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
 Style: Dialog,Amaranth PL,75,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.5,1,2,10,10,10,1
-Style: Znak,Bahnschrift,50,&H00F0F0F0,&H000000FF,&H000F0F0F,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,0,5,10,10,10,1
+Style: Gazeta/Tradycyjne,EB Garamond,45,&H001A1A1A,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+Style: Karen_Tsukihi,Amaranth PL,75,&H0092936C,&H000000FF,&H0046BDE4,&H00000000,0,0,0,0,100,100,0,0,1,3,1,2,10,10,10,1
+Style: Karen_end,Amaranth PL,75,&H0046BDE4,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,1,2,10,10,10,1
+Style: Kimi no shiranai monogatari,Playfair Display Medium,50,&H00F0F0F0,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,2,3,10,30,10,1
+Style: Kimi no shiranai monogatari - up,Playfair Display Medium,50,&H00F0F0F0,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,2,9,10,30,10,1
+Style: Note,Sans Serif Collection,50,&H00224159,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,7,10,10,10,1
 Style: Plansza,MS Mincho,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: Plansza - Grey,MS Mincho,70,&H00ACADAC,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: Plansza - black\white,MS Mincho,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,5,10,10,10,1
+Style: Plansza - orange,MS Mincho,70,&H005674F4,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
 Style: Plansza Blue,MS Mincho,70,&H006F4240,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
 Style: Plansza Blue Yellow,MS Mincho,70,&H0064A4CA,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
-Style: Plansza Red,MS Mincho,70,&H002E48E4,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,5,10,10,10,1
-Style: Plansza gold,MS Mincho,70,&H007593A7,&H000000FF,&H007593A7,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
-Style: Plansza brown,MS Mincho,70,&H00514E64,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
-Style: Note,Sans Serif Collection,50,&H00224159,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,7,10,10,10,1
-Style: Plansza black,MS Mincho,70,&H000F0F0F,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
-Style: Plansza Green,MS Mincho,70,&H00696E58,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
-Style: Stable,Metropolis,50,&H00FFFFFF,&H000000FF,&H004B235A,&H00000000,0,0,0,0,100,100,1,0,1,1.5,0,3,30,30,10,1
-Style: Kimi no shiranai monogatari,Playfair Display Medium,50,&H00F0F0F0,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,2,3,10,30,10,1
-Style: Karen_end,Amaranth PL,75,&H0046BDE4,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,1,2,10,10,10,1
-Style: Tsukihi_end,Amaranth PL,75,&H0046BDE4,&H000000FF,&H0092936C,&H00000000,0,0,0,0,100,100,0,0,1,3.2,1,2,10,10,10,1
-Style: Karen_Tsukihi,Amaranth PL,75,&H0092936C,&H000000FF,&H0046BDE4,&H00000000,0,0,0,0,100,100,0,0,1,3,1,2,10,10,10,1
 Style: Plansza Blue light,MS Mincho,70,&H00DF9C54,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
-Style: Plansza Yellow,MS Mincho,70,&H0013A5E3,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
-Style: Gazeta/Tradycyjne,EB Garamond,45,&H001A1A1A,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
-Style: Plansza - Grey,MS Mincho,70,&H00ACADAC,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: Plansza Green,MS Mincho,70,&H00696E58,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: Plansza Red,MS Mincho,70,&H002E48E4,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,5,10,10,10,1
 Style: Plansza Red - left,MS Mincho,70,&H002E48E4,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,4,10,10,10,1
-Style: Plansza - black\white,MS Mincho,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,5,10,10,10,1
-Style: Plansza gold\white,MS Mincho,70,&H00FFFFFF,&H000000FF,&H007593A7,&H00000000,0,0,0,0,100,100,0,0,1,3,0,5,10,10,10,1
-Style: Plansza - orange,MS Mincho,70,&H005674F4,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
-Style: 帰り道ーOP2,Arial,50,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,3,30,30,10,1
+Style: Plansza Yellow,MS Mincho,70,&H0013A5E3,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: Plansza black,MS Mincho,70,&H000F0F0F,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
 Style: Plansza black - left,MS Mincho,70,&H000F0F0F,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
-Style: Kimi no shiranai monogatari - up,Playfair Display Medium,50,&H00F0F0F0,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,2,9,10,30,10,1
+Style: Plansza brown,MS Mincho,70,&H00514E64,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: Plansza gold,MS Mincho,70,&H007593A7,&H000000FF,&H007593A7,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: Plansza gold\white,MS Mincho,70,&H00FFFFFF,&H000000FF,&H007593A7,&H00000000,0,0,0,0,100,100,0,0,1,3,0,5,10,10,10,1
+Style: Stable,Metropolis,50,&H00FFFFFF,&H000000FF,&H004B235A,&H00000000,0,0,0,0,100,100,1,0,1,1.5,0,3,30,30,10,1
+Style: Tsukihi_end,Amaranth PL,75,&H0046BDE4,&H000000FF,&H0092936C,&H00000000,0,0,0,0,100,100,0,0,1,3.2,1,2,10,10,10,1
+Style: Znak,Bahnschrift,50,&H00F0F0F0,&H000000FF,&H000F0F0F,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,0,5,10,10,10,1
+Style: 帰り道ーOP2,Arial,50,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,3,30,30,10,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Comment: 0,0:00:02.75,0:00:04.42,Default,,0,0,0,,それはともかく 阿良々木(あららぎ)さん
-Dialogue: 0,0:00:02.75,0:00:04.42,Dialog,,0,0,0,,Tak czy inaczej, Panie Araragi
+Dialogue: 0,0:00:02.75,0:00:04.42,Dialog,,0,0,0,,Tak czy inaczej, Araragi-san.
 Comment: 0,0:00:04.55,0:00:05.38,Default,,0,0,0,,（阿良々木）何だよ
 Dialogue: 0,0:00:04.55,0:00:05.38,Dialog,,0,0,0,,O co chodzi?
 Comment: 0,0:00:05.67,0:00:07.47,Default,,0,0,0,,私は おなかが すいていますよ？
@@ -72,7 +72,7 @@ Dialogue: 0,0:00:17.23,0:00:19.27,Dialog,,0,0,0,,Lubię wszytko.
 Comment: 0,0:00:19.35,0:00:20.27,Default,,0,0,0,,（阿良々木）ふうん
 Dialogue: 0,0:00:19.35,0:00:20.27,Dialog,,0,0,0,,Hmm.
 Comment: 0,0:00:20.69,0:00:23.11,Default,,0,0,0,,阿良々木さんの手も\Nおいしかったです
-Dialogue: 0,0:00:20.69,0:00:23.11,Dialog,,0,0,0,,Twoja ręka również była pyszna, Panie Araragi.
+Dialogue: 0,0:00:20.69,0:00:23.11,Dialog,,0,0,0,,Twoja ręka również była pyszna, Araragi-san.
 Dialogue: 0,0:00:23.40,0:00:24.94,Dialog,,0,0,0,,Moja ręka nie jest jedzeniem.
 Comment: 0,0:00:23.40,0:00:24.94,Default,,0,0,0,,（阿良々木）\N僕の手は食べ物じゃない
 Comment: 0,0:00:25.23,0:00:28.36,Default,,0,0,0,,またまた ご謙遜を\Nおいしかったのは本当です
@@ -114,6 +114,47 @@ Dialogue: 0,0:01:54.25,0:01:56.26,帰り道ーOP2,,0,0,0,,Choć to okrężna dro
 Dialogue: 0,0:01:56.26,0:01:59.26,帰り道ーOP2,,0,0,0,,Wcale taka nie jest
 Comment: 0,0:01:59.95,0:02:05.95,Default,,0,0,0,,〜♪
 Comment: 0,0:01:59.83,0:02:05.83,Default,,0,0,0,,〜♪
+Dialogue: 0,0:02:07.02,0:02:08.77,Plansza,,0,0,0,,{\fs80\pos(960,384)}"Tak przy okazji Hachikuji, naprawdę
+Dialogue: 0,0:02:07.02,0:02:08.77,Plansza,,0,0,0,,{\fs80\pos(976,744)}byłaś kiedyś w domu swojej mamy?"
+Dialogue: 0,0:02:08.77,0:02:09.73,Plansza Red,,0,0,0,,{\frz270\pos(1096,440)}"Na prawdę. Nie kłamię."
+Dialogue: 0,0:02:09.73,0:02:10.53,Plansza,,0,0,0,,{\fs100\pos(956,676)}"Rozumiem... ..."
+Dialogue: 0,0:02:10.53,0:02:11.19,Plansza Red,,0,0,0,,{\frz270\pos(1228,208)}Ale,
+Dialogue: 0,0:02:10.53,0:02:11.19,Plansza Red,,0,0,0,,{\frz270\pos(1080,504)}Dawno mnie tam nie było
+Dialogue: 0,0:02:10.53,0:02:11.19,Plansza Red,,0,0,0,,{\frz270\pos(684,440)}Dlatego się zgubiłam
+Dialogue: 0,0:02:11.19,0:02:11.82,Plansza,,0,0,0,,{\pos(524,408)}Prawdopodobnie nie.
+Dialogue: 0,0:02:11.19,0:02:11.82,Plansza,,0,0,0,,{\pos(716,680)}Chociaż natknęłam się na ślimaka,
+Dialogue: 0,0:02:11.19,0:02:11.82,Plansza,,0,0,0,,{\pos(780,924)}Choć to nie pierwszy raz, gdy tu jestem
+Dialogue: 0,0:02:11.82,0:02:12.36,Plansza - orange,,0,0,0,,{\fs100\frz270\pos(1120,388)}Nie, jednak,
+Dialogue: 0,0:02:12.36,0:02:12.86,Plansza,,0,0,0,,{\pos(528,320)}Dlaczego Hachikuji,
+Dialogue: 0,0:02:12.36,0:02:12.86,Plansza,,0,0,0,,{\pos(600,560)}Natknełaś się na ślimaka?
+Dialogue: 0,0:02:12.86,0:02:13.32,Plansza - orange,,0,0,0,,{\fs100\frz270\pos(1180,384)}Powód.
+Dialogue: 0,0:02:13.32,0:02:13.74,Plansza,,0,0,0,,{\pos(652,360)}Atak wampira miał swój powód.
+Dialogue: 0,0:02:13.32,0:02:13.74,Plansza,,0,0,0,,{\pos(764,556)}Tak wobec Hanekawy, jak Senjōgahary.
+Dialogue: 0,0:02:13.74,0:02:14.07,Plansza - orange,,0,0,0,,{\frz270\pos(1256,308)}Skoro tak
+Dialogue: 0,0:02:13.74,0:02:14.07,Plansza - orange,,0,0,0,,{\frz270\pos(1084,348)}Hachikuji też
+Dialogue: 0,0:02:13.74,0:02:14.07,Plansza - orange,,0,0,0,,{\frz270\pos(876,412)}Musi miec powód.
+Dialogue: 0,0:02:14.07,0:02:14.41,Plansza,,0,0,0,,{\pos(860,284)}"……no cóż. To proste podejście, ale samo dotarcie
+Dialogue: 0,0:02:14.07,0:02:14.41,Plansza,,0,0,0,,{\fs60\pos(924,472)}do celu nie jest celem, ty po prostu chcesz spotkać swoją mamę, prawda?”
+Dialogue: 0,0:02:14.07,0:02:14.41,Plansza,,0,0,0,,{\fs60\pos(888,804)}"Powiedzieć, że tylko to okrutne określenie, ale tak właśnie jest."
+Dialogue: 0,0:02:14.41,0:02:14.74,Plansza Yellow,,0,0,0,,{\fs50\frz270\pos(1700,444)}"W takim razie, czy nie lepiej, \Nżeby przyszli się spotkać? 
+Dialogue: 0,0:02:14.41,0:02:14.74,Plansza Yellow,,0,0,0,,{\fs50\frz270\pos(208,528)}Przecież nawet jesli nie trafisz\N do domu Tsunade to mama nie jest\N chyba zamknięta w środku, prawda?"
+Dialogue: 0,0:02:14.74,0:02:15.03,Plansza,,0,0,0,,{\fs90\pos(956,456)}"To nie możliwe. Właściwie, bezcelowe."
+Dialogue: 0,0:02:15.03,0:02:15.24,Plansza Yellow,,0,0,0,,{\frz270\pos(1108,520)}Odpowiada or razu Hachikuji.
+Dialogue: 0,0:02:15.24,0:02:15.53,Plansza,,0,0,0,,{\pos(500,360)}Gdyby było to możliwe,
+Dialogue: 0,0:02:15.24,0:02:15.53,Plansza,,0,0,0,,{\pos(544,556)}Dawno bym to już zrobiła.
+Dialogue: 0,0:02:15.53,0:02:15.74,Plansza Yellow,,0,0,0,,{\fs80\frz270\pos(1116,460)}Ale, to jest niemożliwe.
+Dialogue: 0,0:02:15.74,0:02:15.95,Plansza,,0,0,0,,{\fs110\pos(966,254)}Resztka
+Dialogue: 0,0:02:15.95,0:02:16.12,Plansza Yellow,,0,0,0,,{\fs110\pos(966,254)}Duch
+Dialogue: 0,0:02:16.12,0:02:16.24,Plansza,,0,0,0,,{\fs110\pos(966,254)}Resztka
+Dialogue: 0,0:02:16.24,0:02:16.41,Plansza Yellow,,0,0,0,,{\fs110\pos(966,254)}Duch
+Dialogue: 0,0:02:16.41,0:02:16.53,Plansza,,0,0,0,,{\fs110\pos(966,254)}Resztka
+Dialogue: 0,0:02:16.53,0:02:16.74,Plansza Yellow,,0,0,0,,{\fs110\pos(966,254)}Duch
+Dialogue: 0,0:02:16.74,0:02:17.53,Plansza,,0,0,0,,{\pos(776,252)}Skoro nawet nie mogę zadzwonić do mamy
+Dialogue: 0,0:02:16.74,0:02:17.53,Plansza,,0,0,0,,{\pos(336,396)}"Hmm... ..."
+Dialogue: 0,0:02:16.74,0:02:17.53,Plansza,,0,0,0,,{\pos(764,544)}"Zostaje mi tylko iść do niej w ten sposób.
+Dialogue: 0,0:02:16.74,0:02:17.53,Plansza,,0,0,0,,{\pos(728,704)}Nawet wiedząc, że na pewno nie dotrę."
+Dialogue: 0,0:02:17.62,0:02:22.04,Plansza - orange,,0,0,0,,{\pos(972,678)}Ślimak Mayoi Część Trzecia
+Dialogue: 0,0:02:17.62,0:02:22.04,Plansza - orange,,0,0,0,,{\fs40\pos(964,212)}Odcinek piąty
 Comment: 0,0:02:22.48,0:02:25.23,Default,,0,0,0,,（阿良々木）\N八九寺 僕には\Nよく分からないけれど
 Dialogue: 0,0:02:22.48,0:02:25.23,Dialog,,0,0,0,,Hachikuji, nie do końca rozumiem, ale...
 Comment: 0,0:02:25.31,0:02:27.06,Default,,0,0,0,,お前は\Nお母さんに会いたいんだよな？
@@ -158,7 +199,7 @@ Comment: 0,0:03:14.19,0:03:15.03,Default,,0,0,0,,あ…
 Comment: 0,0:03:15.57,0:03:19.37,Default,,0,0,0,,（阿良々木）\Nすると 今まで いい子だった分\N反動が来てさ
 Dialogue: 0,0:03:15.57,0:03:19.37,Dialog,,0,0,0,,A przez to że byłem dobrym dzieciakem spotkałem się z negatywną reakcją.
 Comment: 0,0:03:19.78,0:03:22.49,Default,,0,0,0,,言葉にならない\N気まずさみたいなものがあってな
-Dialogue: 0,0:03:19.78,0:03:22.49,Dialog,,0,0,0,,Ograneło mnie uczucie, którego nie moge opisać słowami.
+Dialogue: 0,0:03:19.78,0:03:22.49,Dialog,,0,0,0,,Ogarneło mnie uczucie, którego nie moge opisać słowami.
 Comment: 0,0:03:25.04,0:03:27.08,Default,,0,0,0,,（火憐(かれん)）\N兄ちゃんは そんなことだから
 Dialogue: 0,0:03:25.04,0:03:27.08,Karen_end,,0,0,0,,Braciczku, przez to twoje podejście...
 Comment: 0,0:03:27.79,0:03:29.54,Default,,0,0,0,,（阿良々木）\Nそんなことだから 僕は
