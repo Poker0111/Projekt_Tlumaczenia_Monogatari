@@ -18,9 +18,8 @@ Video File: ../../../filmy_seriale/Seriale dla dekeneratów/化物語(2009)/物�
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.500000
-Scroll Position: 62
-Active Line: 95
-Video Position: 3132
+Active Line: 4
+Video Position: 127
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -51,13 +50,15 @@ Style: Plansza gold\white,MS Mincho,70,&H00FFFFFF,&H000000FF,&H007593A7,&H000000
 Style: Plansza - orange,MS Mincho,70,&H005674F4,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
 Style: 帰り道ーOP2,Arial,50,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,3,30,30,10,1
 Style: Plansza black - left,MS Mincho,70,&H000F0F0F,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: Autor,Liberation Serif,75,&H00D44521,&H000000FF,&H0065060C,&H00000000,0,0,0,0,100,100,0,0,1,1.5,1.3,3,20,20,20,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.19,Autor,,0,0,0,,{\fad(400,200)}Tłumaczenie: Poker0111
 Comment: 0,0:00:02.67,0:00:04.05,Default,Japoński,0,0,0,,（電話:忍野(おしの)）\N“迷(まよ)い牛(うし)”
 Dialogue: 0,0:00:02.67,0:00:04.05,Dialog,Dialog,0,0,0,,"Zagubiona krowa".
 Comment: 0,0:00:05.26,0:00:06.80,Dialog,Japoński,0,0,0,,迷い牛だろ そりゃ
-Dialogue: 0,0:00:05.26,0:00:06.80,Dialog,Dialog,0,0,0,,Chyba zagubiona krowa.
+Dialogue: 0,0:00:05.26,0:00:06.80,Dialog,Dialog,0,0,0,,To chyba zagubiona krowa.
 Comment: 0,0:00:07.30,0:00:10.47,Default,Japoński,0,0,0,,カタツムリを漢字で書きゃ\N牛って入っているでしょうが
 Dialogue: 0,0:00:07.30,0:00:10.47,Dialog,Dialog,0,0,0,,Przecież w kanji na ślimaka masz "krowę", nie?
 Dialogue: 0,0:00:07.30,0:00:15.29,Note,Dialog,0,0,0,,{\fs40\\pos(28,16)}Słowo ślimak zapisuje się "蝸牛" gdzie pierwszy znak zmieniając radykał przypomina "wir"=渦" a drugi to "krowa"="牛"

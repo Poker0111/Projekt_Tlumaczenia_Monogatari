@@ -18,13 +18,11 @@ Video File: ../../../filmy_seriale/Seriale dla dekeneratów/化物語(2009)/物�
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.250000
-Scroll Position: 99
-Active Line: 144
-Video Position: 4790
+Active Line: 2
+Video Position: 66
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
 Style: Dialog,Amaranth PL,75,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.5,1,2,10,10,10,1
 Style: Gazeta/Tradycyjne,EB Garamond,45,&H001A1A1A,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
 Style: Karen_Tsukihi,Amaranth PL,75,&H0092936C,&H000000FF,&H0046BDE4,&H00000000,0,0,0,0,100,100,0,0,1,3,1,2,10,10,10,1
@@ -52,9 +50,11 @@ Style: Stable,Metropolis,50,&H00FFFFFF,&H000000FF,&H004B235A,&H00000000,0,0,0,0,
 Style: Tsukihi_end,Amaranth PL,75,&H0046BDE4,&H000000FF,&H0092936C,&H00000000,0,0,0,0,100,100,0,0,1,3.2,1,2,10,10,10,1
 Style: Znak,Bahnschrift,50,&H00F0F0F0,&H000000FF,&H000F0F0F,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,0,5,10,10,10,1
 Style: 帰り道ーOP2,Arial,50,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,3,30,30,10,1
+Style: Autor,Liberation Serif,75,&H00D44521,&H000000FF,&H0065060C,&H00000000,0,0,0,0,100,100,0,0,1,1.5,1.3,3,20,20,20,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.75,Autor,,0,0,0,,{\fad(400,200)}Tłumaczenie: Poker0111
 Comment: 0,0:00:02.75,0:00:04.42,Default,,0,0,0,,それはともかく 阿良々木(あららぎ)さん
 Dialogue: 0,0:00:02.75,0:00:04.42,Dialog,,0,0,0,,Tak czy inaczej, Araragi-san.
 Comment: 0,0:00:04.55,0:00:05.38,Default,,0,0,0,,（阿良々木）何だよ
@@ -136,7 +136,7 @@ Dialogue: 0,0:02:13.74,0:02:14.07,Plansza - orange,,0,0,0,,{\frz270\pos(876,412)
 Dialogue: 0,0:02:14.07,0:02:14.41,Plansza,,0,0,0,,{\pos(860,284)}"……no cóż. To proste podejście, ale samo dotarcie
 Dialogue: 0,0:02:14.07,0:02:14.41,Plansza,,0,0,0,,{\fs60\pos(924,472)}do celu nie jest celem, ty po prostu chcesz spotkać swoją mamę, prawda?”
 Dialogue: 0,0:02:14.07,0:02:14.41,Plansza,,0,0,0,,{\fs60\pos(888,804)}"Powiedzieć, że tylko to okrutne określenie, ale tak właśnie jest."
-Dialogue: 0,0:02:14.41,0:02:14.74,Plansza Yellow,,0,0,0,,{\fs50\frz270\pos(1700,444)}"W takim razie, czy nie lepiej, \Nżeby przyszli się spotkać? 
+Dialogue: 0,0:02:14.41,0:02:14.74,Plansza Yellow,,0,0,0,,{\fs50\frz270\pos(1700,444)}"W takim razie, czy nie lepiej, \Nżeby przyszli się spotkać?
 Dialogue: 0,0:02:14.41,0:02:14.74,Plansza Yellow,,0,0,0,,{\fs50\frz270\pos(208,528)}Przecież nawet jesli nie trafisz\N do domu Tsunade to mama nie jest\N chyba zamknięta w środku, prawda?"
 Dialogue: 0,0:02:14.74,0:02:15.03,Plansza,,0,0,0,,{\fs90\pos(956,456)}"To nie możliwe. Właściwie, bezcelowe."
 Dialogue: 0,0:02:15.03,0:02:15.24,Plansza Yellow,,0,0,0,,{\frz270\pos(1108,520)}Odpowiada or razu Hachikuji.
@@ -159,8 +159,10 @@ Comment: 0,0:02:22.48,0:02:25.23,Default,,0,0,0,,（阿良々木）\N八九寺 �
 Dialogue: 0,0:02:22.48,0:02:25.23,Dialog,,0,0,0,,Hachikuji, nie do końca rozumiem, ale...
 Comment: 0,0:02:25.31,0:02:27.06,Default,,0,0,0,,お前は\Nお母さんに会いたいんだよな？
 Dialogue: 0,0:02:25.31,0:02:27.06,Dialog,,0,0,0,,Chcesz się spotkaś z swoją mamą, prawda?
+Dialogue: 0,0:02:27.13,0:02:27.38,Plansza,,0,0,0,,{\pos(960,702)}Czarny
 Comment: 0,0:02:27.65,0:02:29.52,Dialog,,0,0,0,,（八九寺）\N子供が\Nお母さんに会いたいと思うのは
-Dialogue: 0,0:02:27.65,0:02:31.53,Dialog,,0,0,0,,Myśle, że gdy dziecko chce się spotkać z swoją mamą  to jest normalne uczucia.
+Dialogue: 0,0:02:27.65,0:02:31.53,Dialog,,0,0,0,,Myśle, że gdy dziecko chce się spotkać z swoją mamą to jest normalne uczucia.
+Dialogue: 0,0:02:31.59,0:02:32.97,Plansza,,0,0,0,,{\pos(960,702)}Czarny
 Comment: 0,0:02:29.61,0:02:31.53,Default,,0,0,0,,普通の感情だと思いますが
 Dialogue: 0,0:02:31.86,0:02:32.90,Dialog,,0,0,0,,Czy się mylę?
 Comment: 0,0:02:31.86,0:02:32.90,Default,,0,0,0,,違いますか？
@@ -186,6 +188,9 @@ Dialogue: 0,0:02:54.30,0:02:57.76,Dialog,,0,0,0,,Ach... nie o to chodzi.\NProstu
 Comment: 0,0:02:57.84,0:02:58.68,Default,,0,0,0,,ん？
 Comment: 0,0:02:59.14,0:03:02.56,Default,,0,0,0,,（阿良々木）\N僕ってさ 中学までは\Nすっげ〜いい子だったんだよ
 Dialogue: 0,0:02:59.14,0:03:02.56,Dialog,,0,0,0,,Widzisz, byłem bardzo grzecznym dzieciakiem aż do gimnazjum.
+Dialogue: 0,0:03:02.62,0:03:04.04,Plansza Red,,0,0,0,,{\fs90\pos(1404,848)\frz30.52}Tata
+Dialogue: 0,0:03:04.04,0:03:08.63,Plansza,,0,0,0,,{\fs80\frz270\pos(1668,556)}Tato, mamo, dziękuję
+Dialogue: 0,0:03:04.04,0:03:08.63,Plansza,,0,0,0,,{\fs80\frz270\pos(268,612)}Koyomi
 Comment: 0,0:03:03.14,0:03:03.98,Default,,0,0,0,,意味もなく 親に
 Comment: 0,0:03:04.06,0:03:06.10,Default,,0,0,0,,反抗したりも\Nしなかったしな
 Dialogue: 0,0:03:03.14,0:03:06.10,Dialog,,0,0,0,,Bez powodu nie buntowałem się moim rodzicą.
@@ -193,6 +198,9 @@ Comment: 0,0:03:06.35,0:03:08.56,Default,,0,0,0,,育ててくれてることに\
 Dialogue: 0,0:03:06.35,0:03:08.56,Dialog,,0,0,0,,Jestem wdzięczny za to że mnie wychowują.
 Comment: 0,0:03:09.02,0:03:10.65,Default,,0,0,0,,ほほう ご立派です
 Dialogue: 0,0:03:09.02,0:03:10.65,Dialog,,0,0,0,,Ho ho, jak wspaniale.
+Dialogue: 0,0:03:10.71,0:03:14.05,Plansza black,,0,0,0,,{\fs35\pos(1180,276)\frz352.8}Małpa dała krabowi pestkę persymony. \NKrab dał małpie ryżowe kulki.
+Dialogue: 0,0:03:10.71,0:03:14.05,Plansza black,,0,0,0,,{\fs35\frz352.8\pos(532,204)}Szybko, wyłaź, pestko persymony,\Nalbo ciachnę cię nożyczkami,
+Dialogue: 0,0:03:10.71,0:03:14.05,Plansza Red,,0,0,0,,{\fs65\frz270\pos(1780,480)}Podręcznik liceum Naoetsu
 Comment: 0,0:03:11.11,0:03:13.99,Default,,0,0,0,,（阿良々木）\Nけど 高校で勉強についていけなく\Nなっちゃってさ
 Dialogue: 0,0:03:11.11,0:03:13.99,Dialog,,0,0,0,,Ale w liceum przestałem nadążać z nauką.
 Comment: 0,0:03:14.19,0:03:15.03,Default,,0,0,0,,あ…
@@ -200,6 +208,9 @@ Comment: 0,0:03:15.57,0:03:19.37,Default,,0,0,0,,（阿良々木）\Nすると �
 Dialogue: 0,0:03:15.57,0:03:19.37,Dialog,,0,0,0,,A przez to że byłem dobrym dzieciakem spotkałem się z negatywną reakcją.
 Comment: 0,0:03:19.78,0:03:22.49,Default,,0,0,0,,言葉にならない\N気まずさみたいなものがあってな
 Dialogue: 0,0:03:19.78,0:03:22.49,Dialog,,0,0,0,,Ogarneło mnie uczucie, którego nie moge opisać słowami.
+Dialogue: 0,0:03:22.56,0:03:22.81,Plansza,,0,0,0,,{\pos(960,702)}Czerwony
+Dialogue: 0,0:03:23.39,0:03:27.14,Plansza Red,,0,0,0,,{\fs40\pos(940,496)}Braciczku, \Nprzez to twoje\N podejście
+Dialogue: 0,0:03:27.14,0:03:27.52,Plansza,,0,0,0,,{\pos(960,702)}Czarny
 Comment: 0,0:03:25.04,0:03:27.08,Default,,0,0,0,,（火憐(かれん)）\N兄ちゃんは そんなことだから
 Dialogue: 0,0:03:25.04,0:03:27.08,Karen_end,,0,0,0,,Braciczku, przez to twoje podejście...
 Comment: 0,0:03:27.79,0:03:29.54,Default,,0,0,0,,（阿良々木）\Nそんなことだから 僕は
@@ -213,8 +224,10 @@ Comment: 0,0:03:44.60,0:03:46.18,Default,,0,0,0,,体ばっか でっかくなっ
 Dialogue: 0,0:03:44.60,0:03:46.18,Dialog,,0,0,0,,Moje ciało jest większe.
 Comment: 0,0:03:46.27,0:03:48.31,Default,,0,0,0,,中身が それに ついていってない\Nって意味だろうから
 Dialogue: 0,0:03:46.27,0:03:48.31,Dialog,,0,0,0,,To chyba znaczy, że nie spełniam oczekiwań.
+Dialogue: 0,0:03:48.46,0:03:49.33,Plansza,,0,0,0,,{\fs50\move(636,900,536,387,18,519)}Czułek
+Dialogue: 0,0:03:48.46,0:03:49.33,Plansza,,0,0,0,,{\fs50\move(1292,888,1396,383,18,519)}Czułek
 Comment: 0,0:03:49.69,0:03:51.65,Default,,0,0,0,,阿良々木さん これでも私
-Dialogue: 0,0:03:49.69,0:03:53.57,Dialog,,0,0,0,,Araragi-san, mimo tego jak jestem, jestem dobrze rozwinięta jak na swoją klasę.
+Dialogue: 0,0:03:49.69,0:03:53.57,Dialog,,0,0,0,,Araragi-san, mimo tego jak jestem, jestem dobrze rozwinięta jak na swój wiek.
 Comment: 0,0:03:51.73,0:03:53.57,Default,,0,0,0,,クラスでは\Nかなり発育の良いほうです
 Comment: 0,0:03:54.11,0:03:56.61,Default,,0,0,0,,（阿良々木）\N確かに\Nなかなか立派な胸をしていたな
 Dialogue: 0,0:03:54.11,0:03:56.61,Dialog,,0,0,0,,Z pewnością miałaś imponujące piersi.
@@ -224,21 +237,25 @@ Comment: 0,0:03:58.91,0:04:00.24,Default,,0,0,0,,いつ触りました？
 Dialogue: 0,0:03:58.91,0:04:00.24,Dialog,,0,0,0,,Kiedy ich dotknąłeś?
 Comment: 0,0:04:00.32,0:04:02.20,Default,,0,0,0,,（阿良々木）\Nえっと 取っ組み合いしたとき
 Dialogue: 0,0:04:00.32,0:04:02.20,Dialog,,0,0,0,,Ech... Kiedy walczyliśmy.
+Dialogue: 0,0:04:03.47,0:04:03.85,Plansza,,0,0,0,,{\pos(960,702)}Czarny
 Comment: 0,0:04:02.41,0:04:03.41,Default,,0,0,0,,えっ
 Comment: 0,0:04:04.08,0:04:06.41,Default,,0,0,0,,ファーストタッチを\N奪われてしまいました！
 Dialogue: 0,0:04:04.08,0:04:06.41,Dialog,,0,0,0,,Straciłam swój pierwszy dotyk.
 Comment: 0,0:04:06.87,0:04:07.71,Default,,0,0,0,,（阿良々木）ファーストタッチ？
 Dialogue: 0,0:04:06.87,0:04:07.71,Dialog,,0,0,0,,Pierwszy dotyk?
+Dialogue: 0,0:04:07.77,0:04:08.85,Plansza black,,0,0,0,,{\move(58,338,1092,396,19,1062)}Pszczoła
 Comment: 0,0:04:09.25,0:04:12.38,Default,,0,0,0,,ファーストキスより ファーストタッチのほうが\N先だなんて
 Dialogue: 0,0:04:09.25,0:04:12.38,Dialog,,0,0,0,,Straciłam szybciej pierwszy dotyk od pierwszego pocałunku.
 Comment: 0,0:04:12.46,0:04:15.46,Default,,0,0,0,,八九寺真宵(まよい)は いやらしい女の子に\Nなってしまいました！
 Dialogue: 0,0:04:12.46,0:04:15.46,Dialog,,0,0,0,,Mayoi Hachikuji stała się bezbożną kobietą.
+Dialogue: 0,0:04:15.53,0:04:15.99,Plansza,,0,0,0,,{\pos(960,702)}Czarny
 Comment: 0,0:04:16.34,0:04:20.47,Default,,0,0,0,,（阿良々木）\Nあっ そうだ 八九寺ちゃん\Nそういえば すっかり忘れてたね
 Dialogue: 0,0:04:16.34,0:04:20.47,Dialog,,0,0,0,,O, racja, kompletnie o tym zapomniałem, Hachikuji-chan.
 Comment: 0,0:04:20.55,0:04:22.43,Default,,0,0,0,,約束どおり お小遣いをあげよう
 Dialogue: 0,0:04:20.55,0:04:22.43,Dialog,,0,0,0,,Tak jak obiecałem dam ci kieszonkowe.
 Comment: 0,0:04:22.89,0:04:24.81,Default,,0,0,0,,このタイミングで\N言わないでください！
 Dialogue: 0,0:04:22.89,0:04:24.81,Dialog,,0,0,0,,Proszę nie mów tego w tym momencie!
+Dialogue: 0,0:04:25.33,0:04:25.95,Plansza,,0,0,0,,{\pos(960,702)}Czarny
 Comment: 0,0:04:24.89,0:04:25.85,Default,,0,0,0,,がうっ
 Comment: 0,0:04:27.23,0:04:28.56,Default,,0,0,0,,がうっ がうっ がうっ
 Comment: 0,0:04:28.94,0:04:31.31,Default,,0,0,0,,どっ どうどう　よしよしよ〜し
@@ -252,6 +269,7 @@ Dialogue: 0,0:04:36.28,0:04:37.65,Dialog,,0,0,0,,Może powiesz parę słów!?
 Comment: 0,0:04:38.03,0:04:38.86,Default,,0,0,0,,ん…
 Comment: 0,0:04:40.03,0:04:40.86,Default,,0,0,0,,ありがとう？
 Dialogue: 0,0:04:40.03,0:04:40.86,Dialog,,0,0,0,,Dziękuję?
+Dialogue: 0,0:04:39.88,0:04:40.93,Plansza,,0,0,0,,{\fs130\frz270\pos(1112,544)}Dziękuję?
 Comment: 0,0:04:41.74,0:04:44.37,Default,,0,0,0,,（八九寺）\N違います！\N謝罪を要求しています！
 Dialogue: 0,0:04:41.74,0:04:44.37,Dialog,,0,0,0,,Nie o to chodzi! Żądam przeprosin!
 Comment: 0,0:04:44.45,0:04:47.54,Default,,0,0,0,,（阿良々木）\Nていうか 別にいいだろ\N減るもんじゃないし
@@ -268,6 +286,7 @@ Comment: 0,0:04:56.63,0:04:59.63,Default,,0,0,0,,（阿良々木）\N残念な�
 Dialogue: 0,0:04:56.63,0:04:59.63,Dialog,,0,0,0,,Niestety tą przyjemność miałe tylko raz.
 Comment: 0,0:04:59.72,0:05:01.05,Default,,0,0,0,,（八九寺）童貞野郎なんですね！
 Dialogue: 0,0:04:59.72,0:05:01.05,Dialog,,0,0,0,,Więc jesteś prawiczkiem!
+Dialogue: 0,0:05:02.07,0:05:02.82,Plansza,,0,0,0,,{\pos(960,448)}Czy ty wiesz, uczennico podstawówki?
 Comment: 0,0:05:01.18,0:05:02.01,Default,,0,0,0,,（阿良々木）あっ
 Comment: 0,0:05:03.09,0:05:04.64,Default,,0,0,0,,（八九寺）がう！ がうう！\N（阿良々木）いっ う…
 Dialogue: 0,0:05:04.72,0:05:06.43,Dialog,,0,0,0,,Ej, uważaj!
