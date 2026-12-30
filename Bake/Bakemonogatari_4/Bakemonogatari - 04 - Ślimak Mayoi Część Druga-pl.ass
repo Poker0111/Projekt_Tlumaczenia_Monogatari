@@ -18,6 +18,7 @@ Video File: ../../../filmy_seriale/Seriale dla dekeneratów/化物語(2009)/物�
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.500000
+Scroll Position: 1025
 Active Line: 4
 Video Position: 127
 
@@ -32,7 +33,7 @@ Style: Plansza Blue Yellow,MS Mincho,70,&H0064A4CA,&H000000FF,&H00000000,&H00000
 Style: Plansza Red,MS Mincho,70,&H002E48E4,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,5,10,10,10,1
 Style: Plansza gold,MS Mincho,70,&H007593A7,&H000000FF,&H007593A7,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
 Style: Plansza brown,MS Mincho,70,&H00514E64,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
-Style: Note,Sans Serif Collection,50,&H00224159,&H000000FF,&H0036668F,&H00000000,-1,0,0,0,100,100,0,0,1,1.2,0,7,10,10,10,1
+Style: Note,Noto Serif Ahom,45,&H00224159,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,7,10,10,0,1
 Style: Plansza black,MS Mincho,70,&H000F0F0F,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
 Style: Plansza Green,MS Mincho,70,&H00696E58,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
 Style: Stable,Metropolis,50,&H00FFFFFF,&H000000FF,&H004B235A,&H00000000,0,0,0,0,100,100,1,0,1,1.5,0,3,30,30,10,1

@@ -18,7 +18,9 @@ Video File: ../../../filmy_seriale/Seriale dla dekeneratów/化物語(2009)/化�
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.250000
-Video Position: 93
+Scroll Position: 181
+Active Line: 194
+Video Position: 7232
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -31,7 +33,7 @@ Style: Plansza Blue Yellow,MS Mincho,70,&H0064A4CA,&H000000FF,&H00000000,&H00000
 Style: Plansza Red,MS Mincho,70,&H002E48E4,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
 Style: Plansza gold,MS Mincho,70,&H007593A7,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
 Style: Plansza brown,MS Mincho,70,&H00514E64,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
-Style: Note,Helvetica,60,&H00224159,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: Note,Noto Serif Ahom,45,&H00224159,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,7,10,10,0,1
 Style: Plansza black,MS Mincho,70,&H000F0F0F,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
 Style: Plansza Green,MS Mincho,70,&H00696E58,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
 Style: Stable,Metropolis,48,&H00FFFFFF,&H000000FF,&H004B235A,&H00000000,0,0,0,0,100,100,1,0,1,1.5,0,3,30,30,10,1
@@ -62,10 +64,10 @@ Dialogue: 0,0:00:17.29,0:00:17.46,Plansza Blue,Plansza,0,0,0,,{\pos(960,452)}Ace
 Dialogue: 0,0:00:17.29,0:00:17.46,Plansza Blue,Plansza,0,0,0,,{\pos(954,644)}Heart Under Blade
 Dialogue: 0,0:00:17.46,0:00:17.58,Plansza,Plansza,0,0,0,,{\pos(966,416)}Prawość
 Dialogue: 0,0:00:17.62,0:00:17.79,Plansza Blue,Plansza,0,0,0,,{\pos(962,410)}Obowiązek
-Dialogue: 1,0:00:17.79,0:00:17.96,Plansza,Plansza,0,0,0,,{\pos(974,272)}Nadszedł czas aby porozmawiać o
+Dialogue: 1,0:00:17.79,0:00:17.96,Plansza,Plansza,0,0,0,,{\pos(974,272)}Nadszedł czas, aby porozmawiać o
 Dialogue: 1,0:00:17.79,0:00:17.96,Plansza,Plansza,0,0,0,,{\pos(976,456)}Kiss Shot Acerola-Orion Heart Under Blade
 Dialogue: 0,0:00:17.79,0:00:17.96,Plansza,Plansza,0,0,0,,{\pos(980,648)}To mój obowiazek.
-Dialogue: 1,0:00:17.96,0:00:18.54,Plansza Blue,Plansza,0,0,0,,{\pos(974,272)}Nadszedł czas aby porozmawiać o
+Dialogue: 1,0:00:17.96,0:00:18.54,Plansza Blue,Plansza,0,0,0,,{\pos(974,272)}Nadszedł czas, aby porozmawiać o
 Dialogue: 1,0:00:17.96,0:00:18.54,Plansza Blue,Plansza,0,0,0,,{\pos(976,456)}Kiss Shot Acerola-Orion Heart Under Blade.
 Dialogue: 0,0:00:17.96,0:00:18.54,Plansza Blue,Plansza,0,0,0,,{\pos(980,648)}To mój obowiazek.
 Dialogue: 0,0:00:20.58,0:00:24.67,Znak,Plansza,0,0,0,,{\an7\frz270\pos(1220,268)}Przed Liceum Naotsu
@@ -85,16 +87,16 @@ Dialogue: 0,0:00:47.44,0:00:47.99,Plansza Blue,Plansza,0,0,0,,{\pos(962,430)}Ara
 Dialogue: 0,0:00:49.57,0:00:50.07,Plansza,Plansza,0,0,0,,{\fs50\pos(1162,472)}Światło
 Dialogue: 0,0:00:49.57,0:00:50.07,Plansza,Plansza,0,0,0,,{\fs50\pos(1506,302)}Światło
 Dialogue: 0,0:00:53.99,0:00:54.20,Plansza,Plansza,0,0,0,,{\fs70\pos(726,418)}Poznałem ją podczas przerwy wiosenej
-Dialogue: 0,0:00:54.20,0:00:54.41,Plansza Blue Yellow,Plansza,0,0,0,,{\an1\fs70\frz270\pos(1362,160)}To było szokujące
+Dialogue: 0,0:00:54.20,0:00:54.41,Plansza Blue Yellow,Plansza,0,0,0,,{\an1\fs70\frz270\pos(1362,160)}To było szokujące,
 Dialogue: 0,0:00:54.20,0:00:54.41,Plansza Blue Yellow,Plansza,0,0,0,,{\an1\fs70\frz270\pos(626,156)}Spotkanie
 Dialogue: 0,0:00:54.20,0:00:54.41,Plansza Blue Yellow,Plansza,0,0,0,,{\an1\fs70\frz270\pos(626,156)}Spotkanie
 Dialogue: 0,0:00:54.20,0:00:54.41,Plansza Blue Yellow,Plansza,0,0,0,,{\an1\fs70\frz270\pos(878,166)}a zarazem katastrofalne
 Dialogue: 0,0:00:54.41,0:00:54.62,Plansza,Plansza,0,0,0,,{\an1\fs60\pos(448,508)}W każdym razie uważam, że miałem pecha
 Dialogue: 0,0:00:55.95,0:00:56.16,Plansza,Plansza,0,0,0,,{\fs60\pos(958,396)}——Oczywiście, w tym samym sensie, w którym akurat nie udało mi się uniknąć tego pecha,
 Dialogue: 0,0:00:55.95,0:00:56.16,Plansza,Plansza,0,0,0,,{\fs60\pos(958,552)}nawet jeśli do tej pory akurat udawało mi się go unikać——
-Dialogue: 0,0:00:56.16,0:00:56.37,Plansza Blue,Plansza,0,0,0,,{\fs70\pos(962,472)}Gdy kogoś innego spotkał ten samo los
-Dialogue: 0,0:00:56.37,0:00:56.58,Plansza,Plansza,0,0,0,,{\pos(962,468)}Prawdopodobnie, By tak nie było
-Dialogue: 0,0:00:57.83,0:00:58.04,Plansza,Plansza,0,0,0,,{\pos(960,466)}Powiedzenie, że miałem pecha wystarczy.
+Dialogue: 0,0:00:56.16,0:00:56.37,Plansza Blue,Plansza,0,0,0,,{\fs70\pos(962,472)}Gdy kogoś innego spotkał ten samo los,
+Dialogue: 0,0:00:56.37,0:00:56.58,Plansza,Plansza,0,0,0,,{\pos(962,468)}Prawdopodobnie, by tak nie było
+Dialogue: 0,0:00:57.83,0:00:58.04,Plansza,Plansza,0,0,0,,{\pos(960,466)}Powiedzenie, że miałem pecha tu wystarczy.
 Dialogue: 0,0:00:58.04,0:00:58.25,Plansza Red,Plansza,0,0,0,,{\pos(942,466)}To niezwykle nieodpowiedzialne słowa,
 Dialogue: 0,0:01:01.33,0:01:01.50,Plansza,Plansza,0,0,0,,{\fs120\pos(968,420)}Meme Oshino
 Dialogue: 0,0:01:04.79,0:01:05.00,Plansza,Plansza,0,0,0,,{\frz270\pos(1056,490)}Ostatecznie tam to
@@ -109,15 +111,15 @@ Dialogue: 0,0:01:06.38,0:01:06.71,Plansza Red,Plansza,0,0,0,,{\fs40\pos(386,450)
 Dialogue: 0,0:01:06.38,0:01:06.71,Plansza Red,Plansza,0,0,0,,{\fs40\pos(448,542)}by poruszała się jakoś energicznie.
 Dialogue: 0,0:01:06.38,0:01:06.71,Plansza Red,Plansza,0,0,0,,{\fs40\pos(792,644)}Senjougahara zawsze przesiaduje sama w kącie klasy, czytając książki.
 Dialogue: 0,0:01:06.38,0:01:06.71,Plansza Red,Plansza,0,0,0,,{\fs40\pos(732,738)}Czasem są to skomplikowanie wyglądające tomy w twardej oprawie
-Dialogue: 0,0:01:06.38,0:01:06.71,Plansza Red,Plansza,0,0,0,,{\fs40\pos(538,836)}a czasem komiksy z okładkami sugerującymi,
+Dialogue: 0,0:01:06.38,0:01:06.71,Plansza Red,Plansza,0,0,0,,{\fs40\pos(538,836)}a innym komiksy z okładkami sugerującymi,
 Dialogue: 0,0:01:06.38,0:01:06.71,Plansza Red,Plansza,0,0,0,,{\fs35\pos(600,914)}że od samego ich czytania obniża się poziom inteligencji.
 Dialogue: 0,0:01:06.71,0:01:09.92,Znak,Plansza,0,0,0,,{\move(1312,386,1376,386)}Pięć
 Dialogue: 0,0:01:06.71,0:01:09.92,Znak,Plansza,0,0,0,,{\fs40\move(1322,588,1370,588,23,3193)}Najwyższa prędkość
 Dialogue: 0,0:01:06.71,0:01:09.92,Znak,Plansza,0,0,0,,{\fs20\pos(356,518)}Najwyższa prędkość
 Dialogue: 0,0:01:06.71,0:01:09.92,Znak,Plansza,0,0,0,,{\fs15\pos(362,288)}Ograniczenie prędkości
 Dialogue: 0,0:01:06.71,0:01:09.92,Znak,Plansza,0,0,0,,{\fs20\move(360,424,354,422,23,3193)}Pięć
-Dialogue: 0,0:01:09.92,0:01:10.13,Plansza,Plansza,0,0,0,,{\frz270\pos(844,502)}To nawet przyjemne,
-Dialogue: 0,0:01:09.92,0:01:10.13,Plansza,Plansza,0,0,0,,{\fs60\frz270\pos(282,514)}byc w najwyższej klasie.
+Dialogue: 0,0:01:09.92,0:01:10.13,Plansza,Plansza,0,0,0,,{\frz270\pos(844,486)}To nawet przyjemne
+Dialogue: 0,0:01:09.92,0:01:10.13,Plansza,Plansza,0,0,0,,{\fs60\frz270\pos(282,538)}byc w najstarszej klasie.
 Dialogue: 0,0:01:10.13,0:01:10.34,Plansza Blue Yellow,Plansza,0,0,0,,{\frz270\pos(940,424)}Po egzaminach
 Dialogue: 0,0:01:10.13,0:01:10.34,Plansza Blue Yellow,Plansza,0,0,0,,{\fs60\frz270\pos(696,546)}w 10 najlepszych osobach
 Dialogue: 0,0:01:10.13,0:01:10.34,Plansza Blue Yellow,Plansza,0,0,0,,{\fs60\frz270\pos(474,466)}jest zapisane imie
@@ -237,14 +239,14 @@ Dialogue: 0,0:04:58.24,0:04:59.11,Dialog,JP,0,0,0,,Nienaganna,
 Dialogue: 0,0:04:57.17,0:04:58.24,Dialog,JP,0,0,0,,Zdyscyplinowana,
 Comment: 0,0:04:59.26,0:05:01.55,Default,JP,0,0,0,,恐ろしく真面目で\N教師受けもいいという
 Dialogue: 0,0:04:59.26,0:05:01.55,Dialog,JP,0,0,0,,Przerażająco poważna i lubiana przez nauczycieli.
-Dialogue: 0,0:05:01.61,0:05:03.74,Note,,0,0,0,,{\fs50\frz240.2\pos(1552,882)}Liceum Naoetsu
-Dialogue: 0,0:05:01.61,0:05:03.74,Note,,0,0,0,,{\fs50\frz240.2\pos(1428,826)}Tegoroczny Festiwal Kultury
-Dialogue: 0,0:05:01.61,0:05:03.74,Note,,0,0,0,,{\fs50\frz240.2\pos(1316,744)}Kandydaci
-Dialogue: 0,0:05:01.61,0:05:03.74,Note,,0,0,0,,{\fs50\frz240.2\pos(1154,780)}Stoiska festiwalowe
-Dialogue: 0,0:05:01.61,0:05:03.74,Note,,0,0,0,,{\fs50\frz240.2\pos(1088,656)}Naleśniki
-Dialogue: 0,0:05:01.61,0:05:03.74,Note,,0,0,0,,{\fs50\frz240.2\pos(984,578)}Mini-gry
-Dialogue: 0,0:05:01.61,0:05:03.74,Note,,0,0,0,,{\fs50\frz240.2\pos(892,482)}Teatr
-Dialogue: 0,0:05:01.61,0:05:03.74,Note,,0,0,0,,{\fs50\frz240.2\pos(772,442)}Chór
+Dialogue: 0,0:05:01.61,0:05:03.74,Note,,0,0,0,,{\fs50\frz240.2\pos(1660,738)}Liceum Naoetsu
+Dialogue: 0,0:05:01.61,0:05:03.74,Note,,0,0,0,,{\fs50\frz240.2\pos(1608,554)}Tegoroczny Festiwal Kultury
+Dialogue: 0,0:05:01.61,0:05:03.74,Note,,0,0,0,,{\fs50\frz240.2\pos(1384,656)}Kandydaci
+Dialogue: 0,0:05:01.61,0:05:03.74,Note,,0,0,0,,{\fs50\frz240.2\pos(1278,616)}Stoiska festiwalowe
+Dialogue: 0,0:05:01.61,0:05:03.74,Note,,0,0,0,,{\fs50\frz240.2\pos(1136,584)}Naleśniki
+Dialogue: 0,0:05:01.61,0:05:03.74,Note,,0,0,0,,{\fs50\frz240.2\pos(1024,522)}Mini-gry
+Dialogue: 0,0:05:01.61,0:05:03.74,Note,,0,0,0,,{\fs50\frz240.2\pos(920,458)}Teatr
+Dialogue: 0,0:05:01.61,0:05:03.74,Note,,0,0,0,,{\fs50\frz240.2\pos(788,406)}Chór
 Comment: 0,0:05:01.97,0:05:03.68,Default,JP,0,0,0,,委員長の中の委員長である
 Dialogue: 0,0:05:01.97,0:05:03.68,Dialog,JP,0,0,0,,Przewodnicząca nad przewodniczącymi.
 Comment: 0,0:05:05.35,0:05:07.60,Default,JP,0,0,0,,（羽川）\N参考までに 阿良々木くんは
